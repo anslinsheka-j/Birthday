@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: pink;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* Text Style */
+.Happy__Birthday {
+    font-family: 'Arial';
+    color: #c2185b;
+    font-size: 3.5em;
+    font-weight: 700;
+    text-shadow: 2px 2px 5px rgba(255,255,255,0.7);
+}
+
+/* Cake */
+.cake {
+    font-size: 60px;
+    text-align: center;
+    animation: bounce 2s infinite;
+}
+
+/* Animation */
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+/* Confetti */
+body::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: radial-gradient(circle, white 2px, transparent 2px);
+    background-size: 50px 50px;
+    animation: fall 5s linear infinite;
+}
+
+@keyframes fall {
+    from { background-position: 0 -100px; }
+    to { background-position: 0 100vh; }
+}
